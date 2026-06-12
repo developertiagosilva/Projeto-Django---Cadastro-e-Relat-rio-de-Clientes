@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=[device-width], initial-scale=1.0">
+    {%  load static %}
+    <link rel="stylesheet" href="{% static 'app/style.css' %}">
+    <title>Formulário</title>
+</head>
+<body>
+
+    <h1>Suas Informações</h1>
+
+    <form action="" method="post">
+        {%  csrf_token %}
+
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="text" id="email" name="email" required>
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" required>
+
+        <label for="nascimento">Data de Nascimento:</label>
+        <input type="date" id="nascimento" name="nascimento" required>
+
+        <button type="submit">Enviar</button>
+
+        
+
+        <br><br>
+
+        <a href="{% url 'relatorio' %}">Consultar</a>
+
+    </form>
+</body>
+</html>
